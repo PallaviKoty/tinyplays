@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="room" x2="0" y2="1"><stop stop-color="#f1ddf8"/><stop offset="1" stop-color="#ffe8df"/></linearGradient>
+    <linearGradient id="bear" x2="0" y2="1"><stop stop-color="#ffce91"/><stop offset="1" stop-color="#e89c65"/></linearGradient>
+    <clipPath id="frame"><rect width="600" height="360" rx="33"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0h600v360H0Z" fill="url(#room)"/>
+    <path d="M0 252h600v108H0Z" fill="#f4d0b6"/>
+    <path d="M0 245h600v12H0Z" fill="#feeede"/>
+    <path d="M44 255v-47m13 47v-63m-1 29q-26-8-31-32 28 1 31 32Zm0-10q3-24 29-33-1 26-29 33Z" fill="#9fc6a4" stroke="#739878" stroke-width="3"/>
+    <path d="M26 232h62l-8 38H35Z" fill="#eca993"/>
+    <path d="M422 38h112v113H422z" fill="#fff5ec" stroke="#c6a9c8" stroke-width="5"/>
+    <path d="M432 48h92v93h-92z" fill="#bde4f2"/>
+    <circle cx="500" cy="75" r="13" fill="#ffe38d"/>
+    <path d="M432 113q40-39 92 5v23h-92Z" fill="#b2d5a5"/>
+    <path d="M478 47v95m-47-48h93" stroke="#fff5ec" stroke-width="6"/>
+    <ellipse cx="306" cy="301" rx="218" ry="46" fill="#fff1d2"/>
+    <ellipse cx="306" cy="301" rx="198" ry="36" fill="none" stroke="#e9bfb1" stroke-width="3" stroke-dasharray="5 8"/>
+    <ellipse cx="297" cy="306" rx="160" ry="13" fill="#bb816a" opacity=".22"/>
+    <g stroke="#754c3b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M165 262q-34 7-30 24 8 21 63 13m58-36q32-4 43 14 10 26-53 24" fill="url(#bear)"/>
+      <path d="M169 228q29-28 69-22 47 9 44 48-3 47-56 49-57 5-67-36-4-22 10-39Z" fill="#a5c8ec"/>
+      <path d="M190 254q31 19 71-1l-6 18q-32 18-62 1Z" fill="#d4e7f8" stroke="none"/>
+      <circle cx="151" cy="125" r="31" fill="url(#bear)"/>
+      <circle cx="264" cy="122" r="29" fill="url(#bear)"/>
+      <circle cx="150" cy="125" r="16" fill="#ecaa9d" stroke="none"/>
+      <circle cx="263" cy="123" r="15" fill="#ecaa9d" stroke="none"/>
+      <path d="M130 178q-8-67 74-70 77-6 87 58 9 58-67 69-84 10-94-57Z" fill="url(#bear)"/>
+      <path d="M149 153q14-26 48-30" fill="none" stroke="#ffe0ad" stroke-width="8"/>
+      <path d="M164 184q1-25 50-25 44-3 49 24 2 24-37 33-54 8-62-32Z" fill="#ffefcb" stroke="none"/>
+      <path d="M166 160q7-10 16-2m54-5q8-10 17-2m-51 38q10 14 23 0" fill="none"/>
+      <path d="M207 177q-11-8 6-11 17-1 8 9-7 10-14 2Z" fill="#754c3b"/>
+      <ellipse cx="157" cy="177" rx="10" ry="5" fill="#ee9c92" stroke="none"/>
+      <ellipse cx="263" cy="169" rx="11" ry="6" fill="#ee9c92" stroke="none"/>
+      <path d="M185 236q15 20 32 23 19 5 13 18-5 13-27 4-26-8-44-30m112-22q26-13 45-36 11-11 20-3 7 10-5 22-26 33-54 38" fill="url(#bear)"/>
+      <!-- A little tower with visible block faces and a roof being placed. -->
+      <path d="M323 246h93v54h-93Z" fill="#a6d9bb"/>
+      <path d="m416 246 24-12v53l-24 13Z" fill="#76b69b"/>
+      <path d="m323 246 25-12h92l-24 12Z" fill="#c6ead4"/>
+      <path d="M342 202h71v44h-71Z" fill="#f7ad9c"/>
+      <path d="m413 202 20-11v44l-20 11Z" fill="#dc8b83"/>
+      <path d="m342 202 20-11h71l-20 11Z" fill="#ffd1b6"/>
+      <path d="m332 139-36 46 72 8Z" fill="#ffdb83"/>
+      <path d="m332 139 18-8 34 52-16 10Z" fill="#edb166"/>
+      <path d="m449 283 50 4-4 31-49-4Z" fill="#bcb5eb"/>
+      <path d="m449 283 17-13 50 4-17 13Zm50 4 17-13-4 31-17 13Z" fill="#d8cdf5"/>
+    </g>
+    <path d="M372 131v-13m14 21 9-8m-35-3-7-10" fill="none" stroke="#bd865f" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

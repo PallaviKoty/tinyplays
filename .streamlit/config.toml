@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#A53E32"
+backgroundColor = "#FFFBF2"
+secondaryBackgroundColor = "#F3EBFB"
+textColor = "#35283A"
+borderColor = "#C7ADBD"
+font = "sans-serif"
+headingFont = "Trebuchet MS"
+headingFontSizes = ["40px", "30px", "22px", "18px", "16px", "14px"]
+baseRadius = "large"
+buttonRadius = "full"
+showWidgetBorder = true
+paddingTop = "1rem"
+paddingBottom = "3rem"

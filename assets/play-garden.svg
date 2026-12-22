@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b5e3f6"/><stop offset="1" stop-color="#fff5dc"/>
+    </linearGradient>
+    <linearGradient id="fur" x2="0" y2="1">
+      <stop stop-color="#fff9e8"/><stop offset="1" stop-color="#f6d4ad"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="600" height="360" rx="33"/></clipPath>
+    <g id="flower">
+      <path d="M0 0v23q7-11 13-9M0 19q-6-10-12-8" fill="none" stroke="#538664" stroke-width="3" stroke-linecap="round"/>
+      <path d="M0-8c8-11 17 1 8 7 11 7 0 17-8 9-8 8-19-2-8-9-9-6 0-18 8-7Z" fill="#ffc187"/>
+      <circle r="4" fill="#fff1a7"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0h600v360H0z" fill="url(#sky)"/>
+    <circle cx="92" cy="74" r="44" fill="#ffdd86"/>
+    <path d="M22 112q-14-19 23-22 8-20 33-10 15-12 30 4 33-2 33 14t-31 13Z
+             M273 67q-5-13 18-16 5-18 25-16 18-17 37 4 25-5 31 12 22 2 21 15Z"
+          fill="#fffaf0" opacity=".92"/>
+    <path d="M0 244Q85 175 185 223t165 0q117-63 250-4v141H0Z" fill="#b7dca3"/>
+    <path d="M0 286q104-48 233-15t199-6q89-24 168 17v78H0Z" fill="#91c5a0"/>
+    <path d="M510 257q42-61 90-59v82q-49-25-90-23ZM0 248q49-25 98 0Q41 249 0 277Z" fill="#80b995"/>
+    <use href="#flower" x="48" y="286"/><use href="#flower" x="550" y="278"/>
+    <use href="#flower" x="515" y="324" transform="rotate(-13 515 324)"/>
+    <ellipse cx="273" cy="312" rx="143" ry="15" fill="#548a70" opacity=".32"/>
+    <g stroke="#704938" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <!-- The kite and string form the action line of the scene. -->
+      <path d="M343 230q75 14 67-40t54-52" fill="none"/>
+      <path d="M470 39l50 39-55 61-37-64Z" fill="#ffcc72"/>
+      <path d="m470 39-5 100 55-61Z" fill="#f69787"/>
+      <path d="m428 75 92 3" fill="none"/>
+      <path d="M492 109q47 20 24 61t35 48" fill="none" stroke="#8a6caa"/>
+      <path d="m516 142-18-8 3 19 15-7 15 11 4-18Zm0 43-17-1 7 14 14-7 17 3-2-16Z" fill="#e1c2f0" stroke="#8a6caa" stroke-width="2.5"/>
+      <!-- A floppy-eared bunny runs with the kite. -->
+      <circle cx="213" cy="269" r="24" fill="#fff0d4"/>
+      <path d="M247 269q-22 22-57 22-18 4-9 17 17 16 73-3m37-33q16 13 44 14 20 4 15 17-10 18-59 4" fill="url(#fur)"/>
+      <path d="M222 245q15-33 48-30 52-6 53 34-4 42-49 57-47 8-63-22-9-20 11-39Z" fill="#87c7e9"/>
+      <path d="M225 261q42 20 85-13l-4 14q-35 33-83 14Z" fill="#fff4dd" stroke="none"/>
+      <path d="M242 166q-57-14-83-51-17-30 4-31 32 4 88 64m26 5q-5-47-39-85-19-18-25 1-4 33 40 95" fill="url(#fur)"/>
+      <path d="M232 143q-36-26-59-44-13-7-7 8 15 24 56 41m38-8q-8-38-27-58-10-9-7 5 7 26 23 49" fill="#ecacaa" stroke="none"/>
+      <path d="M206 187q11-52 78-47 61 5 62 47 7 42-51 56-75 7-89-33-4-10 0-23Z" fill="url(#fur)"/>
+      <path d="M224 178q16-24 40-25" stroke="#fff9ea" stroke-width="7" fill="none" opacity=".85"/>
+      <path d="M242 187q8-11 17-2m39-1q8-9 16 1m-47 24q10 16 25-2" fill="none"/>
+      <path d="m273 196 13-2-6 7Z" fill="#e59b9c" stroke-width="2.5"/>
+      <ellipse cx="240" cy="202" rx="12" ry="6" fill="#f0a8a2" stroke="none"/>
+      <ellipse cx="315" cy="200" rx="11" ry="6" fill="#f0a8a2" stroke="none"/>
+      <path d="M302 252q17-3 27-25 6-14 17-10 15 7 3 22-11 21-40 28" fill="url(#fur)"/>
+      <path d="M228 247q-23-8-38-27-10-8-16 1-5 12 8 22l33 23" fill="url(#fur)"/>
+    </g>
+    <path d="M95 239q20 3 29-8m-23 27q24 2 41-11m247 64q10-11 21-6m47-35q9-9 19-4"
+          stroke="#548367" stroke-width="3" fill="none" stroke-linecap="round" opacity=".75"/>
+  </g>
+</svg>
